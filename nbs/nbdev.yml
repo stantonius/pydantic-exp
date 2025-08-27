@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "pydantic_exp"
+  site-url: "https://craig.github.io/pydantic-exp"
+  description: "Experiments and explorations with Pydantic"
+  repo-branch: main
+  repo-url: "https://github.com/craig/pydantic-exp"
